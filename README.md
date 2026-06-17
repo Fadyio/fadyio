@@ -1,5 +1,5 @@
 <div align="center">
-  <img alt="Logo" src="Logo.svg" height="400"/>
+  <img alt="Logo" src="logo.svg" height="400"/>
 </div>
 
 <h1 align="center">👋 Hi there</h1>
